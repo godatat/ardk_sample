@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  m_configObjects:
+    Niantic.Lightship.AR.LightshipSettings: {fileID: 11400000, guid: ce7b4cc6a86d3fe42be9dffcc5ab9040, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 25548284c01c0054881a2f9a7ed4aa74, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 91d77b8c93984694ab370cf9a19eba6b, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: ea2f1714fd4de7f41b7886b8c82d5edd, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: f1cec00c846b7bf4dbf690fbf93f39d2, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 4dfa55e7c48737f419998e7ab783ecaf, type: 2}
+  m_UseUCBPForAssetBundles: 0
